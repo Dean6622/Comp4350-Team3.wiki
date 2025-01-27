@@ -1,0 +1,1 @@
+[meeting minutes](https://github.com/Dean6622/Comp4350-Team3/blob/main/Documentation/meeting_minutes.md)
