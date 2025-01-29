@@ -24,7 +24,7 @@
        * daily/monthly balance check
        * Check daily reports
     * Task pinboard
-       * A broad that allow a team of people view what’s going on
+       * A board that allows a team of people to view what’s going on
 * Xiang Shi
     * Shopping web 
     * Developer’s tool like helping to create tickets
@@ -83,7 +83,7 @@
 
 ### Discussion
 ##### Prof Notes
-* Clarified sprint 2 we need approx. 50% user sotires done and sprint 3 basically all user stories done
+* Clarified sprint 2 we need approx. 50% user stories done and sprint 3 basically all user stories done
 * Idea we choose is good but lacks a bit of novelty
 * Need 1 non functional feature related to capacity
 
@@ -167,15 +167,41 @@
 
 ##### TA Notes
 * Presentation has to be 10 min + Q/A 2 min
-* Make sure to assign everyone to the issues
+* Make sure to assign issues to everyone
 * Non function features can be called load balancing
 
 ##### Non functional Feature
 * Load balancing
-    * It's user story is: As a system admin, I want the system to respond to 20 users concurrently hanling a total of 200 requests per meinute so that the system remains reliable under many users.
+    * It's user story is: As a system admin, I want the system to respond to 20 users concurrently handling a total of 200 requests per minute so that the system remains reliable under many users.
 
 ##### Additional notes
 * Presentation length currently is at 6 min
-* Aim to have at least 2 practice presenations, 1 for the weekend and the morning of the presentation in person.
+* Aim to have at least 2 practice presentations, 1 for the weekend and the morning of the presentation in person.
 
+# Jan 27, 8:30 PM
+
+##### Length of Meeting
+* 40 min
+
+##### Attendance
+* Everyone was present
+
+##### Agenda
+* Practice Presentation
+* Come up with a project name
+
+### Discussion
+
+##### Deciding project Name
+* Candidates
+  * Simple Finance
+  * Balance Manager
+  * Personal Finance Manager
+* Result
+  * End up choosing simple finance by random number generator
+
+#### Presentation 
+* Lasted 6:20
+* Maybe add more examples to lengthen the presentation
+* Need to practice on Tuesday morning in person
 
