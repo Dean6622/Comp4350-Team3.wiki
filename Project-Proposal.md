@@ -33,7 +33,6 @@ Scalability (non functional feature)
 * DB: MongoDB
 * Front End: React
 * Logic: NodeJS + ExpressJS
-* Code Styling: ESLint
 
 # User Stories for Core Features
 User Profile
