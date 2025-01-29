@@ -29,7 +29,7 @@ Goals for the Future
 Scalability (non functional feature)
 * System can withstand a large number of users sending a large number of requests in a short time frame.
 
-Technologies
+# Technologies
 * DB: MongoDB
 * Front End: React
 * Logic: NodeJS + ExpressJS
