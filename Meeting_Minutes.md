@@ -140,8 +140,8 @@
     * As a user, I should be able to receive notifications about my progress, so that I stay on track.
 
 ##### Target due dates
-* Slides to be finished by thursday 
-* Issues to be finished by thursday
+* Slides to be finished by Thursday 
+* Issues to be finished by Thursday
 * Vision statement to be finished Thursday
 
 ##### Additional Notes
@@ -178,7 +178,7 @@
 * Presentation length currently is at 6 min
 * Aim to have at least 2 practice presentations, 1 for the weekend and the morning of the presentation in person.
 
-# Jan 27, 8:30 PM
+# Jan 27, 8:30 PM (Team Meeting)
 
 ##### Length of Meeting
 * 40 min
