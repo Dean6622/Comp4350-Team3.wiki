@@ -31,7 +31,7 @@ Scalability (non functional feature)
 
 # Technologies
 * DB: MongoDB
-* Front End: React
+* Front End: Next.js
 * Logic: NodeJS + ExpressJS
 
 # User Stories for Core Features
