@@ -205,3 +205,95 @@
 * Maybe add more examples to lengthen the presentation
 * Need to practice on Tuesday morning in person
 
+# Feb 3 at 8:15 PM (Team Meeting)
+
+##### Length of Meeting
+* 1hr and 20 min
+
+##### Attendance
+* Everyone was present
+
+##### Agenda
+* Start dividing issues to people
+
+##### Discussion
+* Decided to push front end layout design to do in person tomorrow
+* Need to double check the due date for Sprint 2 since it is technically during reading week
+* Decided each person should be issued at least 1 of the tasks first and once they finish they pick another task to do
+   * Made sure all the high priority tasks are immediately assigned
+* If we make a mistake with commit messages, immediately contact Xiang Shi
+
+
+# Feb 4 at 12:34 AM (Team Meeting)
+
+##### Length of Meeting
+* 10 min
+
+##### Attendance
+* Everyone but Summit
+
+##### Agenda
+* Get as much of the ui/ux layed out as possible 
+
+##### Discussion
+* Figured out layout of login and main page
+* Main page will have the transactions on it
+
+
+# Feb 11 at 7:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 1 hr
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Progress Check
+* Discuss how database schemas look
+
+##### Discussion
+* Database Schemas
+  * Users
+    * Username
+    * Password
+  * Transactions
+    * Date
+    * Amount
+    * Currency
+    * Tags (Nested document)
+      * Name
+      * Color in hex code 
+* Architecture diagram
+  *  Tools for creating diagram: draw.io
+* Dividing up next wave of tasks
+  * Eric: edit/delete/add transactions
+  * Han: start working on front end, discuss more in detail at a later time with Xiang
+  * Summit: Unit test for login page to start with
+    *  Continue to make sure ESLint adheres to coding style Google
+
+# Feb 22 at 5:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 40 min
+
+##### Attendance
+* Everyone but Summit
+
+##### Agenda
+* Progress Check
+
+##### Discussion
+* Finalized the resolveIssue 13/14 pull request
+* Edit/add should use a pop up window to display transactions
+* Search should only be for the name 
+* Some more task distribution
+  *  Xiang
+     *  Add/edit and delete transactions front end
+  *  Jimmy
+     *  Summary Table  
+  *  Some ideas for technique seminar
+     *  Talk about difficulty in having front and back end in one directory
+     *  Using environment variables for credential safety
+     *  MongoDB ip address restriction issue
+
