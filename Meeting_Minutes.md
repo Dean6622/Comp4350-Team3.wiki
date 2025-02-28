@@ -297,3 +297,31 @@
      *  Using environment variables for credential safety
      *  MongoDB ip address restriction issue
 
+# Feb 24 at 7:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 50 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Progress Discussion
+
+### Discussion
+* Search is almost ready, wait for backend api to be tweaked
+* Sidebar and logout is finished, reset password connection between backend and frontend is done
+  * Still need to do add/edit and delete front end but will do that after the unit test bug
+* Close to being done with unit testing but still getting some errors
+  * Need 10 per feature 
+  * Summit and Han discuss more on testing because they are working on it
+  * Fixed main bug by removing .js from files
+* Transaction data is close to being completely cleaned up
+* Summary table and tag implementation moved to sprint 3
+* Eric
+  * Start working on sequence diagrams
+* Data sharing problem solved
+  * Refresh page because after you refresh all data will be gone if you are using React Contacts
+  * App will reset and if data is stored it will go back to its initial state
+* Change tag from single to a list
+
