@@ -33,30 +33,33 @@ Non-functional requirements tested:
 - Security testing
 - Usability testing
 
-## 3. Test Objectives
+## 3. Test Methodology
 - Validate that the authentication, tag system, transaction controller, and user controller meet the specified
 requirements.
 - Ensure all critical functionalities work as expected.
 - Identify and fix defects before release.
 - Assess performance, security, and usability aspects.
 
-## 4. Test Approach
-### 4.1 Testing Levels
+### 3.1 Testing Levels
 Unit Testing: Conducted by developers to test individual functions.
 
-### 4.2 Testing Types
+### 3.2 Testing Types
 Functional Testing: Validate login, registration, password reset, logout, tag, transaction, and user features.
 -Security Testing: Identify vulnerabilities in authentication, tag management, transactions, and user
 management.
 
-### 4.3 Test Completeness
+### 3.3 Test Completeness
 * 100% unit test coverage for all core features, including authentication, tag system, transaction controller, and user controller.
 * All unit tests pass successfully without errors or failures.
 * Critical edge cases and boundary conditions are tested to ensure robustness.
 * Mocked dependencies are used where applicable to isolate unit testing from external systems.
 * Any failed test cases are resolved, and the code is updated accordingly.
 
-## 5. Test Environment
-* Hardware Requirements: CPU, Memory, Disk space.
+## 4. Resource and Environment
+### 4.1 Testing Tools
+* Jest
+
+### 4.2 Test Environment
+* Hardware Requirements: Intel Core i5 (or equivalent), 8GB, 20GB, Windows 10 / macOS / Linux.
 * Software Requirements: Node.js, Express, MongoDB.
 * Test Data: Sample test users, tags, transactions, and user records
