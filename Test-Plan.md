@@ -6,11 +6,19 @@ This document defines the test strategy, objectives, scope, approach, and resour
 functionality and performance of the authentication, tag system, transaction controller, and user controller.
 
 ## 2. Scope
-The scope defines the features, functional and non-functional requirements of the authentication, tag
+The scope defines the features,functional and non-functional requirements of the authentication, tag
 system, transaction controller, and user controller that will be tested. The test plan ensures that all critical
 components are validated.
 
-### 2.1 In-Scope
+| Name | Username   | Role                 |
+|-----|------------|----------------------|
+| Haozhi Wang | Echo-zzz   | Back-end Developer (Leader) |
+| Xiang Shi | Dean6622   | Front-end Developer  |
+| Eric Chu  | ciire      | Back-end Developer   |
+| Han Sun | hans-um    | Test Manager  |
+| Sumit Saharawat | SumitSaharawat | Test Manager   |
+
+### 2.2 In-Scope
 Functional requirements tested:
 - User Login
 - Account Creation
