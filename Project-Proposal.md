@@ -14,8 +14,8 @@ Our success criteria for SimpleFinance is to achieve 1000 registered users withi
 User Profile
 * Users will be able to create an account to sign into for their own personalized data. Users can also reset their password if they forget it
 
-Display of Stats
-* Allows users to create visualizations such as different charts of the data they have.
+Tags for the transaction
+* Allows users to add their customized tags for each transaction.
 
 Transaction Management
 * Allows users to create, edit, delete, filter and search different transactions
@@ -40,11 +40,6 @@ User Profile
 * As a user, I need to be able to sign in to my account so that I can access all my data in the account.
 * As a user, I should be able to change my password, so that I can still login into my account when I get lost. / still need to figure out the security part (maybe security questions or if left time can try email).
 * As a logged in user, I want to logout of my account so that my account remains secure.
-
-Display of Stats
-* As a user, I should be able to view a summary table of my income and spending, so that I can understand my balance better.
-* As a user, I should be able to view a pie chart of my spending categories, so that I can understand where most of my money is going.
-* As a user, I should be able to see a bar chart of my monthly income vs expenses, so that I can track my financial balance.
 
 Transaction Management
 * As a user, I should be able to search for specific transactions, so that I can quickly find relevant details.
