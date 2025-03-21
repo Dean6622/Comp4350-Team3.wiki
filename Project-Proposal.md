@@ -47,6 +47,11 @@ Transaction Management
 * As a user, I should be able to add a new transaction, so that my spending and income are always up to date.
 * As a user, I should be able to edit or delete transactions, so that I can correct errors or remove duplicates.
 
+Tags for the transaction
+* As a user, I wan to be able to create my customed tag, so that I can make my transactions more organized.
+* As a user, I want to be able to delete my existing tag, so that I can well organize my own tag store.
+* As a user, I want to be able to edit my existing tag, so that I can correct errors or change other styling.
+
 Schedule reminders for upcoming bills
 * As a user, I want to be able to set reminders for bill payments or subscriptions so that I don’t miss the payment due date
 * As a user, I want to be able to receive a notification for the reminder I set so I know that the payment is due	
