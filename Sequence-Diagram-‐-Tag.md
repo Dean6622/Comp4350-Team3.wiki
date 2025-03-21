@@ -1,1 +1,1 @@
-<img width="505" alt="Tag sequence diagram" src="https://github.com/user-attachments/assets/d359f134-71db-4bc9-80b7-b0ba2392e2ea" />
+![tags](https://github.com/user-attachments/assets/46560d1e-0cb7-4222-bc63-48867667662f)
