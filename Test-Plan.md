@@ -42,7 +42,79 @@ Non-functional requirements tested:
 - Assess performance, security, and usability aspects.
 
 ### 3.1 Testing Levels
+
 - Unit Testing: Conducted by developers to test individual functions.
+
+  **User Controller**  
+   * should create a user successfully  
+   * should return an error if user creation fails  
+   * should return an error if user is not found  
+   * should handle errors during retrieval  
+
+  **Transaction Controller**  
+   * should return 201 and transaction data when successful  
+   * should return 500 if transaction creation fails  
+   * should return 200 and a list of formatted transactions  
+   * should return 500 if retrieval fails  
+
+  **Index Controller**  
+   * should return a test JSON response (GET /)  
+   * should return a test JSON response (POST /)  
+
+  **Reminder Controller**  
+   * should add a reminder successfully  
+   * should return error if adding reminder fails  
+   * should update a reminder successfully  
+   * should delete a reminder successfully  
+
+  **Goal Controller**  
+   * should add a goal successfully  
+   * should return 400 if currAmount > goalAmount  
+   * should return 500 if addGoal fails  
+   * should return all goals for a user  
+
+  **Tag Controller**  
+   * should successfully create a tag  
+   * should successfully retrieve all tags  
+   * should successfully update a tag  
+   * should successfully delete a tag  
+
+  **Login Controller**  
+   * should login successfully with correct credentials  
+   * should return 401 for invalid credentials  
+   * should return 404 if user does not exist  
+   * should return 403 if username already exists  
+   * should reset password successfully  
+
+  **User Service Tests**  
+   * should add a user  
+   * should not add a user with duplicate username  
+   * should not add a user without balance  
+   * should get all users  
+
+  **Tag Service Tests**  
+   * should add a valid tag  
+   * should not add a tag without a name  
+   * should not add a tag with an invalid color  
+   * should get all tags for a user  
+
+  **Goals Service Tests**  
+   * should add a goal  
+   * should not add a goal with an invalid category  
+   * should not add a goal with invalid date format  
+   * should not add a goal with negative currAmount or goalAmount  
+
+  **Reminder Service Tests**  
+   * should add a reminder  
+   * should not add a reminder with an invalid date  
+   * should retrieve all reminders for a user  
+   * should edit a reminder  
+
+  **Transaction Service Tests**  
+   * should not add a transaction with missing required fields  
+   * should retrieve all transactions for a user  
+   * should handle multiple tags for a transaction  
+   * should not add a transaction if user balance is insufficient  
 
 - Integration Testing:  Verifies interactions between different modules.
 
