@@ -2,5 +2,10 @@
 * [meeting minutes](https://github.com/Dean6622/Comp4350-Team3/wiki/Meeting_Minutes)
 * [project proposal](https://github.com/Dean6622/Comp4350-Team3/wiki/Project-Proposal)
 * [architecture diagram](https://github.com/Dean6622/Comp4350-Team3/wiki/Diagram)
-* [sequence diagram](https://github.com/Dean6622/Comp4350-Team3/wiki/Sequence-Diagram)
+* [sequence diagram]
+* * [authentication](https://github.com/Dean6622/Comp4350-Team3/wiki/Sequence-Diagram-%E2%80%90-Authentication)
+* * [transaction](https://github.com/Dean6622/Comp4350-Team3/wiki/Sequence-Diagram-%E2%80%90-Transaction)
+* * [tag](https://github.com/Dean6622/Comp4350-Team3/wiki/Sequence-Diagram-%E2%80%90-Tag)
+* * [goal](https://github.com/Dean6622/Comp4350-Team3/wiki/Sequence-Diagram-%E2%80%90-Goal)
+* * [reminder](https://github.com/Dean6622/Comp4350-Team3/wiki/Sequence-Diagram-%E2%80%90-Reminder)
 * [test plan](https://github.com/Dean6622/Comp4350-Team3/wiki/Test-Plan)
