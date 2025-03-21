@@ -325,3 +325,144 @@
   * App will reset and if data is stored it will go back to its initial state
 * Change tag from single to a list
 
+
+# Mar 1 at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 55 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Discuss ideas for the technical seminar
+
+### Discussion
+* Technologies
+  * Discord CI/CD pipeline (Xiang)
+  * Do some demonstrations for the CI/CD pipeline
+* Potential ideas for challenges
+  * Testing process and the problem we occurred
+    * Why didn't we notice the problem ahead of time (build folder)
+    * Talk about initial failed issue
+    * Use module import instead of javascript import
+  * Having to run 2 projects in the same repository
+  * Repository management being difficult
+    * Storing credentials in env variables
+  * CI/CD github actions: no way to run it locally and when you modify it you are jamming the channel because it runs every time (Jimmy)
+    * Created another private git repository with only ci/cd config
+* Design Choice
+  * Reason to use typescript, express (Jimmy)
+  * MongoDB (Eric/Jimmy)
+  * ESLint and how we enforce code styling (Sumit)
+  * Jest testing and why we use jest (Sumit)
+  * Frontend using next.js in conjunction with react
+  * Tailwind (CSS) (Xiang)
+
+
+# Mar 4 at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 1 hr 8 min
+
+##### Attendance
+* Everyone but Sumit (had a viral fever)
+
+##### Agenda
+* Plan out Sprint 3
+
+### Discussion
+* Sumit
+  * Acceptance and integration test
+  * Finish ESLint
+* Han
+  * Unit Test
+  * Set up backend/db for reminder
+* Xiang
+  * Backend/test configuration
+  * Redo tag functionality
+* Jimmy
+  * CI/CD pipeline with docker
+  * set up docker
+* Eric
+  * Redo tag functionality (get all tag for transactionService)
+  * Set up backend/db for financial goal (help with reminder db)
+* Schema
+  * Financial Goals Schema
+    * user: userId
+    * Name: string
+    * time: date
+    * currAmount: number
+    * goalAmount: number
+    * category: string
+  * Reminders Schema
+    * user: userId
+    * name: string
+    * text: string
+    * time: date
+
+# Mar 17 at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 30 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Progress Check
+
+### Discussion
+* ESLint is done
+* Render list of tags today and then start front end of goals
+* Finished goals backend
+* Mostly finished reminder backend but just error checking and making sure everything is running
+* Ideally finish all of goals and reminder feature and all integration test by the end of the week
+* Have everyone test docker
+* Add a viewed field in the reminder db
+
+# Mar 14 at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 30 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Progress Check
+
+### Discussion
+* Change the data visualization feature to tag feature 
+  * Need to add/delete/edit/filter tag
+  * Modify transaction page to attach tag to a transaction
+* Reminders
+  * Created the display but don't have the reminder for goal progress
+  * Still need to integrate the reminders for the goals
+* Integration testing mostly done but some test failed
+  * When logging in with invalid credentials, it unexpectedly fails
+* Unit testing is almost done, just need to check it
+* Have people walk through to check if there are any bugs
+* Eric
+  * Update Sequence diagrams
+* Sumit
+  * Test plan
+
+# Mar 20 at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 30 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Progress Check
+
+### Discussion
+* Make sure to have everything finished today
+* Need to fix the date issue in goals
+* Discussed format of acceptance test
+* Need to clean out outdated users
+  
+    
