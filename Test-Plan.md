@@ -8,7 +8,7 @@ functionality and performance of the authentication, tag system, transaction con
 ## 2. Scope
 The scope defines the features, and functional and non-functional requirements of the authentication, tag
 system, transaction controller, goals controller, reminder controller and user controller that will be tested. The test plan ensures that all critical
-components are validated.
+components are validated. The non functional feature being tested is handling 20 users concurrently and handling a total of 200 requests per minute.
 
 ### 2.1 Roles and Responsibilities
 | Name | Username   | Role                 |
@@ -34,6 +34,7 @@ Non-functional requirements tested:
 - Performance testing
 - Security testing
 - Usability testing
+- Load Balance
 
 ## 3. Test Methodology
 - Validate that the authentication, tag system, transaction controller, goals controller, reminder controller and user controller meet the specified requirements.
@@ -195,6 +196,7 @@ Non-functional requirements tested:
 * Functional Testing: Validate login, registration, password reset, logout, tag, transaction, goals, reminders and user features.
 * Security Testing: Identify vulnerabilities in authentication, tag management, transactions, goals, reminders and user
 management.
+* Stress Testing: Testing load balance
 
 ### 3.3 Test Completeness
 * 100% unit and Integration test coverage for all core features, including authentication, tag system, transaction controller, goals controller, reminder controller and user controller.
@@ -207,6 +209,7 @@ management.
 ## 4. Resource and Environment
 ### 4.1 Testing Tools
 * Jest
+* Jmeter Apache
 
 ### 4.2 Test Environment
 * Hardware Requirements: Intel Core i5 (or equivalent), 8GB, 20GB, Windows 10 / macOS / Linux.
