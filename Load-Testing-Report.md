@@ -13,7 +13,7 @@ Our non-functional feature is to handle 20 concurrent users with handling 200 re
 
 ### How to Run
 1. Start Apache Jmeter
-2. Open the loadTest.jmx file
+2. Open the loadTest.jmx file (jmx file is in the root directory of our repository)
 3. Make sure the application is running
 4. Press start to run the tests
 
