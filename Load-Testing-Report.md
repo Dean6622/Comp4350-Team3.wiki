@@ -1,4 +1,4 @@
-The data of following requests were made within a minute
+The data of following 500 requests were made within a minute
 
 
 ### API Requests Elapsed Time
