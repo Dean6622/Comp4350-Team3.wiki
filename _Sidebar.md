@@ -9,3 +9,4 @@
   * [goal](https://github.com/Dean6622/Comp4350-Team3/wiki/Sequence-Diagram-%E2%80%90-Goal)
   * [reminder](https://github.com/Dean6622/Comp4350-Team3/wiki/Sequence-Diagram-%E2%80%90-Reminder)
 * [test plan](https://github.com/Dean6622/Comp4350-Team3/wiki/Test-Plan)
+* [loading test report](https://github.com/Dean6622/Comp4350-Team3/wiki/Load-Testing-Report)
