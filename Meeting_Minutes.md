@@ -464,5 +464,43 @@
 * Need to fix the date issue in goals
 * Discussed format of acceptance test
 * Need to clean out outdated users
-  
+
+
+
+# Mar 24 at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 26 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Discuss sprint 4
+
+### Discussion
+* Due date is this friday
+* See if there is an autofix for eslint warnings
+* CI/CD is done
+* Load Testing (Eric)
+* Integrate one security scanning tool (Han)
+* Connect tag to the transaction (Xiang)
+
+
+# Mar 27 at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 18 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Progress Check
+
+### Discussion
+* Test coverage is done but transaction service which is 90%
+* Goal is finish test coverage before tomorrow noon
+* Loading test result just needs
+* Remove the filter or fix it for the presentation
     
