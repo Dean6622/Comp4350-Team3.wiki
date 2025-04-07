@@ -1,4 +1,4 @@
-# SimpleFinance 
+# Savi
 Test Plan for Authentication, Tag System, Transaction Controller, Goals Controller, Reminders Controller and User Controller
 
 ## 1. Introduction
