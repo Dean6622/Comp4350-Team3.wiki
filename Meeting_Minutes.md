@@ -401,7 +401,7 @@
     * text: string
     * time: date
 
-# Mar 17 at 8:00 PM (Team Meeting)
+# Mar 14 at 8:00 PM (Team Meeting)
 
 ##### Length of Meeting
 * 30 min
@@ -421,7 +421,7 @@
 * Have everyone test docker
 * Add a viewed field in the reminder db
 
-# Mar 14 at 8:00 PM (Team Meeting)
+# Mar 17 at 8:00 PM (Team Meeting)
 
 ##### Length of Meeting
 * 30 min
