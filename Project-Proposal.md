@@ -14,7 +14,7 @@ Our success criteria for Savi is to achieve 1000 registered users within the fir
 User Profile
 * Users will be able to create an account to sign into for their own personalized data. Users can also reset their password if they forget it
 
-Tags for the transaction
+Customize Tags
 * Allows users to add their customized tags for each transaction.
 
 Transaction Management
@@ -25,6 +25,9 @@ Schedule reminders for upcoming bills
 
 Goals for the Future
 * Allows users to set financial goals that they can track
+
+Dashboard page 
+* include important user information and bar chart for transaciton
 
 Scalability (non functional feature)
 * System can withstand a large number of users sending a large number of requests in a short time frame.
@@ -38,7 +41,7 @@ Scalability (non functional feature)
 User Profile
 * As a user, I should be able to create a personal account by using username and password, so that the system can remember me and my data.
 * As a user, I need to be able to sign in to my account so that I can access all my data in the account.
-* As a user, I should be able to change my password, so that I can still login into my account when I get lost. / still need to figure out the security part (maybe security questions or if left time can try email).
+* As a user, I should be able to change my password, so that I can still login into my account when I get lost. 
 * As a logged in user, I want to logout of my account so that my account remains secure.
 
 Transaction Management
@@ -47,7 +50,7 @@ Transaction Management
 * As a user, I should be able to add a new transaction, so that my spending and income are always up to date.
 * As a user, I should be able to edit or delete transactions, so that I can correct errors or remove duplicates.
 
-Tags for the transaction
+Customize tags
 * As a user, I wan to be able to create my customed tag, so that I can make my transactions more organized.
 * As a user, I want to be able to delete my existing tag, so that I can well organize my own tag store.
 * As a user, I want to be able to edit my existing tag, so that I can correct errors or change other styling.
@@ -60,7 +63,11 @@ Schedule reminders for upcoming bills
 Goals for the Future
 * As a user, I should be able to create financial goals (e.g., saving $1,000), so that I can work toward achieving them.
 * As a user, I should be able to track my progress toward a goal, so that I stay motivated.
-As a user, I should be able to receive notifications about my progress, so that I stay on track.
+* As a user, I should be able to receive notifications about my progress, so that I stay on track.
+
+Dashboard page
+* As a user, I want to look at my saving and spending history in a bar chart, so that I can check my transaction directly. 
+* As a user, I want to see how much I had(balance), how much I saved, and how much I spent, which can make me easy tracking my finance states. 
 
 Scalability
 * As a system admin, I want the system to respond to 20 users concurrently handling a total of 200 requests per minute so that the system remains reliable under many users.
