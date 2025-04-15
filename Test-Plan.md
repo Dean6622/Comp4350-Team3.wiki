@@ -210,11 +210,11 @@ Non-functional requirements tested:
    * Add Goals
    * Delete Goals
    * Edit Goals
-- **Tags**
-   * Get Tags
-   * Add Tags
-   * Delete Tags
-   * Edit Tags
+ **Tags**
+    * Get Tags
+    * Add Tags
+    * Delete Tags
+    * Edit Tags
 
 
 ### 3.2 Testing Types
