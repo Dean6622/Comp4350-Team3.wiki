@@ -46,7 +46,7 @@ User Profile
 
 Transaction Management
 * As a user, I should be able to search for specific transactions, so that I can quickly find relevant details.
-* As a user, I want to be able to filter out transactions specific to certain categories like food, subscriptions, so that I can better keep track of how much I am spending for specific food or subscriptions
+* As a user, I want to be able to filter out transactions by my customized tags, so that I can tracking my transaction quickly. 
 * As a user, I should be able to add a new transaction, so that my spending and income are always up to date.
 * As a user, I should be able to edit or delete transactions, so that I can correct errors or remove duplicates.
 
