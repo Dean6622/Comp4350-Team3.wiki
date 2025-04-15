@@ -23,7 +23,7 @@ Transaction Management
 Schedule reminders for upcoming bills
 * Allows users to set reminders for upcoming bills that are due such as things like monthly subscriptions
 
-Goals for the Future
+Goals Management
 * Allows users to set financial goals that they can track
 
 Dashboard page 
