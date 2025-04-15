@@ -190,6 +190,31 @@ Non-functional requirements tested:
    * I can edit a goal by clicking the 3 dots and selecting Edit on the goal tag.
    * I can add multiple goals by repeating the Create Goal process.
    * I can delete a goal by clicking the 3 dots and selecting Delete on the goal tag.
+- Load Testing
+ **User Profile**
+ * Login
+ * Edit Password
+ * Logout
+ **Transactions**
+ * Get Transaction
+ * Add Transaction
+ * Delete Transaction
+ * Edit Transaction
+ **Reminders**
+ * Get Reminder
+ * Add Reminder
+ * Delete Reminder
+ * Edit Reminder
+ **Goals**
+ * Get Goals
+ * Add Goals
+ * Delete Goals
+ * Edit Goals
+ **Tags**
+ * Get Tags
+ * Add Tags
+ * Delete Tags
+ * Edit Tags
 
 
 ### 3.2 Testing Types
