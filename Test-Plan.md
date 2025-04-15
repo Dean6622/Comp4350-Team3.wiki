@@ -191,6 +191,11 @@ Non-functional requirements tested:
    * I can add multiple goals by repeating the Create Goal process.
    * I can delete a goal by clicking the 3 dots and selecting Delete on the goal tag.
 - Load Testing
+  **Goals**
+   * I can create a new goal by navigating to the Goals page, clicking the Create Goal button, filling out the required information and clicking Create.
+   * I can edit a goal by clicking the 3 dots and selecting Edit on the goal tag.
+   * I can add multiple goals by repeating the Create Goal process.
+   * I can delete a goal by clicking the 3 dots and selecting Delete on the goal tag.
 - **User Profile**
    * Login
    * Edit Password
@@ -210,7 +215,7 @@ Non-functional requirements tested:
    * Add Goals
    * Delete Goals
    * Edit Goals
- **Tags**
+- **Tags**
     * Get Tags
     * Add Tags
     * Delete Tags
