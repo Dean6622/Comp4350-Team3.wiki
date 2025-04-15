@@ -191,26 +191,26 @@ Non-functional requirements tested:
    * I can add multiple goals by repeating the Create Goal process.
    * I can delete a goal by clicking the 3 dots and selecting Delete on the goal tag.
 - Load Testing
- **User Profile**
+- **User Profile**
    * Login
    * Edit Password
    * Logout
- **Transactions**
+- **Transactions**
    * Get Transaction
    * Add Transaction
    * Delete Transaction
    * Edit Transaction
- **Reminders**
+- **Reminders**
    * Get Reminder
    * Add Reminder
    * Delete Reminder
    * Edit Reminder
- **Goals**
+- **Goals**
    * Get Goals
    * Add Goals
    * Delete Goals
    * Edit Goals
- **Tags**
+- **Tags**
    * Get Tags
    * Add Tags
    * Delete Tags
