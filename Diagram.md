@@ -1,2 +1,2 @@
 
-<img width="725" alt="block_diagram_v1" src="https://github.com/user-attachments/assets/753dc92c-9ec8-4638-ae2f-a00340cf3b02" />
+https://cdn.discordapp.com/attachments/1326254791046729812/1361530863065497760/Screenshot_2025-04-14_at_9.37.30_PM.png?ex=67ff17ed&is=67fdc66d&hm=97c2ffe8e03ba2ad4097e97e060324512a8e0bbe8aa380451933d95e514cd8b0&
