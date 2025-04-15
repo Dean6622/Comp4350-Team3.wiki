@@ -182,9 +182,8 @@ Non-functional requirements tested:
    * I can edit a reminder by clicking the 3 dots and selecting the Edit option on the reminder tag.
    * I can add multiple reminders by repeating the Create Reminder process.
    * I can delete reminders by clicking the 3 dots and selecting Delete on the reminder tag.
+   * I can view notifications by clicking on the Notification icon in the top right corner and checking the checkbox so the notification doesn't show up anymore.
 
-  **Notifications**
-   * I can view notifications by clicking on the Notification icon in the top right corner.
 
   **Goals**
    * I can create a new goal by navigating to the Goals page, clicking the Create Goal button, filling out the required information and clicking Create.
