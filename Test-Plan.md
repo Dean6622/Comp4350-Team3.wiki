@@ -175,6 +175,7 @@ Non-functional requirements tested:
    * I can save changes by clicking the Save button after editing a label.
    * I can add multiple labels by repeating the New Label process.
    * I can delete a label by clicking the Delete icon.
+   *I can add a label by clicking +new, filling out the requirements and then saving it. Then I can attach that tag to a transaction by clicking the edit icon of an existing transaction and highlighting the new tag you want to add and clicking save.
 
   **Reminders**
    * I can create a new reminder by navigating to the Reminders page, clicking the Create Reminder button, filling out the required information and then clicking Create.
