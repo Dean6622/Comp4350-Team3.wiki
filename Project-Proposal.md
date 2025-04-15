@@ -60,8 +60,10 @@ Schedule reminders for upcoming bills
 * As a user, I want to be able to receive a notification for the reminder I set so I know that the payment is due	
 * As a user, I want to be able to remove reminders that I no longer need so I don’t get unnecessary notifications for something I no longer am interested in.
 
-Goals for the Future
+Goals management
 * As a user, I should be able to create financial goals (e.g., saving $1,000), so that I can work toward achieving them.
+* As a user, I should be able to adding up my current saved amount of the goal, so that I can be able to accomplish the goal.
+* As a user, I should be able to edit or delete my existing goal, so that I can modify its information.
 * As a user, I should be able to track my progress toward a goal, so that I stay motivated.
 * As a user, I should be able to receive notifications about my progress, so that I stay on track.
 
