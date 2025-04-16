@@ -503,4 +503,43 @@
 * Goal is finish test coverage before tomorrow noon
 * Loading test result just needs
 * Remove the filter or fix it for the presentation
-    
+ 
+# Mar 31 at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 35 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Discuss the presentation
+
+### Discussion
+* Fix filter so that it works with tags
+* Divy up work for presentation slides (potential ideas)
+  *  How did project change- Eric
+  *  How is system tested- Sumit
+  *  What would you do differently- Jimmy
+  *  What took the most time- Jimmy
+  *  Outstanding bugs- Jimmy
+  *  Design Smells- Han 
+  *  Aspects to improve- Han
+  *  What did you learn about team or large project development
+
+# Apr 12  at 8:00 PM (Team Meeting)
+
+##### Length of Meeting
+* 25 min
+
+##### Attendance
+* Everyone
+
+##### Agenda
+* Check in
+
+### Discussion
+* Need to add a way to delete a completed goal
+* Divided up the different tasks for the Project release
+* Fix up the testing to get to 100% code coverage
+
